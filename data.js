@@ -50,12 +50,12 @@ window.PORTFOLIOS = [
     },
     "expertise": [
       {
-        "name": "تعلم الآلة",
+        "name": "Machine learning",
         "level": 92,
         "tools": "PyTorch · Scikit-learn · XGBoost "
       },
       {
-        "name": "الرؤية الحاسوبية",
+        "name": "Computer Vision",
         "level": 82,
         "tools": "OpenCV · YOLO · Vision Transformers"
       },
@@ -108,7 +108,7 @@ window.PORTFOLIOS = [
     "socials": [
       {
         "label": "LinkedIn",
-        "url": "www.linkedin.com/in/ahmedmustafaatia"
+        "url": "https://www.linkedin.com/in/ahmedmustafaatia"
       },
       {
         "label": "GitHub",
